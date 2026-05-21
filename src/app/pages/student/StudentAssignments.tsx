@@ -267,10 +267,10 @@ export function StudentAssignments() {
                                                             })
                                                             : 'N/A'}
                                                     </span>
-                                                    <span className="flex items-center gap-1">
+                                                    {/* <span className="flex items-center gap-1">
                                                         <FileText className="h-4 w-4" />
                                                         Attempt: {assignment.submission_attempt_count ?? 1}
-                                                    </span>
+                                                    </span> */}
                                                 </CardDescription>
                                             </div>
                                         </div>
